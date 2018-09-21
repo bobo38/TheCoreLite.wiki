@@ -3,16 +3,15 @@ Welcome to the TheCoreLite wiki!
 let's try some playground here
 __TOC__
 
-***
 
-# toto
+=toto=
 
 this is a section
 
-# titi
+=titi=
 
 this is another section
 
-## tutu
+==tutu==
 
 let's try to see whether we have a table of content
