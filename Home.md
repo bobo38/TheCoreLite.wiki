@@ -14,6 +14,7 @@ this is a section
 this is the invite: [[TheCoreLite invite|https://discord.gg/YjrSpx]]
 
 [https://raw.github.com/bobo38/TheCoreLite/master/Reference/TheCore.png]
+![TheCore logo](https://raw.github.com/bobo38/TheCoreLite/master/Reference/TheCore.png)
 
 # titi
 
