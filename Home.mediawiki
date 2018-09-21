@@ -12,7 +12,7 @@ this is the invite: [[TheCoreLite invite|https://discord.gg/YjrSpx]]
 
 [https://github.com/bobo38/TheCoreLite/blob/master/Reference/TheCore.png]
 
-![Image Alt](https://raw.github.com/bobo39/TheCoreLite/master/Reference/TheCore.png)
+![Image Alt](https://raw.github.com/bobo38/TheCoreLite/master/Reference/TheCore.png)
 
 =titi=
 
