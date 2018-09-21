@@ -1,7 +1,17 @@
 Welcome to the TheCoreLite wiki!
 
 let's try some playground here
-__TOC__
+
+- [toto](#toto)
+- [titi](#titi)
+  * [tutu](#tutu)
+- [Paste Your Document In Here](#paste-your-document-in-here)
+  * [And a table of contents](#and-a-table-of-contents)
+  * [On the right](#on-the-right)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 
 #blabla
 
