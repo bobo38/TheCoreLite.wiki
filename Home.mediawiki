@@ -8,6 +8,9 @@ __TOC__
 
 this is a section
 
+this is the invite: [[TheCoreLite invite|https://discord.gg/YjrSpx]]
+
+
 =titi=
 
 this is another section
