@@ -5,6 +5,8 @@ __TOC__
 
 #blabla
 
+a header needs space between hash and actual title to display
+
 # toto
 
 this is a section
