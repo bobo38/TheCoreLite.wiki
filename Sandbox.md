@@ -20,7 +20,7 @@ this is a section
 this is the invite: [[TheCoreLite invite|https://discord.gg/YjrSpx]]
 
 [https://raw.github.com/bobo38/TheCoreLite/master/Reference/TheCore.png]
-<p align="center">![TheCore logo](https://raw.github.com/bobo38/TheCoreLite/master/Reference/TheCore.png)
+![TheCore logo](https://raw.github.com/bobo38/TheCoreLite/master/Reference/TheCore.png)
 
 # titi
 
@@ -29,7 +29,7 @@ this is the invite: [[TheCoreLite invite|https://discord.gg/YjrSpx]]
 Jump to Location 1 = Ctrl+J
 </p>
 
-testing centering of text
+<p align="center">testing centering of text
 
 <p align="center">just like Marre's format
 
