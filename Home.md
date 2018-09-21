@@ -2,6 +2,8 @@ Welcome to the TheCoreLite wiki!
 
 let's try some playground here
 
+##### Table of Contents  
+[Headers](#headers)  
 
 ***
 
