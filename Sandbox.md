@@ -24,6 +24,15 @@ this is the invite: [[TheCoreLite invite|https://discord.gg/YjrSpx]]
 
 # titi
 
+<p style="text-align: center;"> Create Location 1 = Ctrl+P
+
+Jump to Location 1 = Ctrl+J
+</p>
+
+<p align="center">testing centering of text
+
+<p align="center">just like Marre's format
+
 this is another section
 
 ## tutu
