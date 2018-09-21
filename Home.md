@@ -4,7 +4,7 @@ let's try some playground here
 __TOC__
 
 
-=toto=
+# toto
 
 this is a section
 
@@ -12,10 +12,10 @@ this is the invite: [[TheCoreLite invite|https://discord.gg/YjrSpx]]
 
 [https://raw.github.com/bobo38/TheCoreLite/master/Reference/TheCore.png]
 
-=titi=
+# titi
 
 this is another section
 
-==tutu==
+## tutu
 
 let's try to see whether we have a table of content
