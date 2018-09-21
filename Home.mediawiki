@@ -10,7 +10,8 @@ this is a section
 
 this is the invite: [[TheCoreLite invite|https://discord.gg/YjrSpx]]
 
-[[File:https://github.com/bobo38/TheCoreLite/blob/master/Reference/TheCore.png|options|caption]]
+[https://github.com/bobo38/TheCoreLite/blob/master/Reference/TheCore.png]
+
 =titi=
 
 this is another section
